@@ -1,4 +1,16 @@
 ![](http://www.habbcrazy.net/resources/fonts/116/chocolatey.gif)
 <br>
 Welcome to the **Chocolatey** Wiki!
+<hr>
+
+* Installing Chocolatey
+* Chocolatey Features
+ * Maintenance Mode
+ * Sending E-Mail with Chocolatey
+ * Restoring Chocolatey Database
+* Customizing Chocolatey
+ * Customizing the Logo
+ * Changing Texts
+ * Changing Templates
+* Contribute to Chocolatey
 
