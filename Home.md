@@ -6,7 +6,8 @@ Welcome to the **Chocolatey** Wiki!
 ### Summary
 * [Installing Chocolatey](Installing-Chocolatey)
 * Chocolatey Features
- * Maintenance Mode
+ * ReCaptcha
+ * [Maintenance Mode](Maintenance-Mode)
  * Sending E-Mail with Chocolatey
  * Restoring Chocolatey Database
 * Customizing Chocolatey
