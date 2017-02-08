@@ -32,6 +32,8 @@ yum install php7.0 php7.0-common php7.0-mbstring php7.0-opcache php7.0-json php7
 
 ### Installing **Composer**
 
+**Observation.:** Some distros allow you install composer by `{apt-get/yum/etc} install composer`
+
 Download from [here](https://getcomposer.org) and put it on the **Chocolatey** folder.
 Run from your terminal: `php composer.phar install`
 
@@ -71,7 +73,8 @@ apt-get install phpmyadmin
 yum install phpmyadmin
 </pre>
 
-Import arcturus-1.3.0.sql.
+
+**Import arcturus-1.3.0.sql.**
 
 Now you need configure the `.env` file from **Chocolatey**. Make sure that you configured all Database Settings correctly.
 
@@ -81,5 +84,34 @@ After the Database Configuration run from the Terminal
 php artisan migrate
 </pre>
 
+## Configuring Chocolatey
 
+Now you only need do custom configuration on `config/chocolatey.php` be sure that you're configuring correctly!!
+
+**Enjoy Chocolatey**
+
+# Installing on Windows
+
+**Warning.:** Chocolatey isn't supported on Microsoft IIS yet.
+
+**Observation.:** This tutorial will be made for XAMPP
+
+**Warning.:** You need Install XAMPP with minimal php version as 7.0
+
+## Downloading XAMPP
+
+Download the latest **XAMPP** Version by clicking [here](https://www.apachefriends.org/download.html)
+
+Install XAMPP.
+
+### Importing Arcturus Database
+
+You need went to **phpMyAdmin** and import **Arcturus** database. You can get it by clicking [here](https://bitbucket.org/Wesley12312/arcturus).
+
+## Installing Chocolatey
+
+You need edit the `.env` file with your Database Credentials & Configuration. After configuring it
+Run on your **CMD** `php artisan migrate`. 
+
+Now you need configure `config/chocolatey.php` and you're all set.
 
