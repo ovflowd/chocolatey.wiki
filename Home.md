@@ -4,7 +4,7 @@ Welcome to the **Chocolatey** Wiki!
 <hr>
 
 ### Summary
-* Installing Chocolatey
+* [Installing Chocolatey](Installing-Chocolatey)
 * Chocolatey Features
  * Maintenance Mode
  * Sending E-Mail with Chocolatey
