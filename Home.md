@@ -10,7 +10,7 @@ Welcome to the **Chocolatey** Wiki!
  * [Maintenance Mode](Maintenance-Mode)
  * [Sending E-Mail with Chocolatey](Sending-E-Mail-with-Chocolatey)
  * [Restoring Chocolatey Database](Restoring-Chocolatey-Database)
- * Clearing Blade Cache (Views)
+ * [Clearing Blade Cache (Views)](Clearing-Blade-Cache)
  * Configuring CORS
 * **Customizing Chocolatey**
  * Customizing the Logo
