@@ -5,13 +5,13 @@ Welcome to the **Chocolatey** Wiki!
 
 ### Summary
 * [Installing Chocolatey](Installing-Chocolatey)
-* Chocolatey Features
+* **Chocolatey Features**
  * [ReCaptcha](ReCaptcha)
  * [Maintenance Mode](Maintenance-Mode)
  * [Sending E-Mail with Chocolatey](Sending-E-Mail-with-Chocolatey)
  * Restoring Chocolatey Database
  * Configuring CORS
-* Customizing Chocolatey
+* **Customizing Chocolatey**
  * Customizing the Logo
  * Changing Texts
  * Changing Templates
