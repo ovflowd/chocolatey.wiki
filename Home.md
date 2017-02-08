@@ -8,7 +8,7 @@ Welcome to the **Chocolatey** Wiki!
 * Chocolatey Features
  * [ReCaptcha](ReCaptcha)
  * [Maintenance Mode](Maintenance-Mode)
- * Sending E-Mail with Chocolatey
+ * [Sending E-Mail with Chocolatey](Sending-E-Mail-with-Chocolatey)
  * Restoring Chocolatey Database
  * Configuring CORS
 * Customizing Chocolatey
