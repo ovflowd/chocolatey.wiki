@@ -3,6 +3,7 @@
 Welcome to the **Chocolatey** Wiki!
 <hr>
 
+### Summary
 * Installing Chocolatey
 * Chocolatey Features
  * Maintenance Mode
