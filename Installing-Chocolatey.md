@@ -1,5 +1,7 @@
 Installing **Chocolatey** it's really simple.
 
+**WARNING.:** CHOCOLATEY MUST BE INSTALLED ON YOUR DOCUMENTROOT, PLEASE DO NOT INSTALL ON SUBDIRECTORIES BECAUSE WILL CONFLICT WITH HABBOWEB!!!
+
 # Installing on Linux
 
 ## Building Chocolatey
