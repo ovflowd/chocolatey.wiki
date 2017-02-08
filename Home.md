@@ -10,6 +10,7 @@ Welcome to the **Chocolatey** Wiki!
  * [Maintenance Mode](Maintenance-Mode)
  * Sending E-Mail with Chocolatey
  * Restoring Chocolatey Database
+ * Configuring CORS
 * Customizing Chocolatey
  * Customizing the Logo
  * Changing Texts
