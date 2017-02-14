@@ -12,6 +12,8 @@ Welcome to the **Chocolatey** Wiki!
  * [Restoring Chocolatey Database](Restoring-Chocolatey-Database)
  * [Clearing Blade Cache (Views)](Clearing-Blade-Cache)
  * [Configuring CORS (Important!!)](Configuring-CORS)
+ * [Configuring Group Badges](Configuring-Habbo-Imaging)
+ * [Configuring Youtube](Youtube)
 * **Customizing Chocolatey**
  * Customizing the Logo
  * Changing Texts
