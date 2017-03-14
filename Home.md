@@ -5,8 +5,8 @@ Welcome to the **Chocolatey** Wiki!
 
 ### The Choco's Handbook
 * **Chocolatey Essentials**
- * [Installing Chocolatey](Installing-Chocolatey)
- * [Configuring SWF](Configuring-the-SWF-for-Arcturus)
+  * [Installing Chocolatey](Installing-Chocolatey)
+  * [Configuring SWF](Configuring-the-SWF-for-Arcturus)
 * **Chocolatey Features**
   * [ReCaptcha](ReCaptcha)
   * [Maintenance Mode](Maintenance-Mode)
