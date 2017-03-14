@@ -5,6 +5,7 @@ Welcome to the **Chocolatey** Wiki!
 
 ### Summary
 * [Installing Chocolatey](Installing-Chocolatey)
+* [Configuring SWF](Configuring-the-SWF-for-Arcturus)
 * **Chocolatey Features**
  * [ReCaptcha](ReCaptcha)
  * [Maintenance Mode](Maintenance-Mode)
