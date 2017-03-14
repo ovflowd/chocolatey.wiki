@@ -3,21 +3,22 @@
 Welcome to the **Chocolatey** Wiki!
 <hr>
 
-### Summary
-* [Installing Chocolatey](Installing-Chocolatey)
-* [Configuring SWF](Configuring-the-SWF-for-Arcturus)
+### The Choco's Handbook
+* **Chocolatey Essentials**
+ * [Installing Chocolatey](Installing-Chocolatey)
+ * [Configuring SWF](Configuring-the-SWF-for-Arcturus)
 * **Chocolatey Features**
- * [ReCaptcha](ReCaptcha)
- * [Maintenance Mode](Maintenance-Mode)
- * [Sending E-Mail with Chocolatey](Sending-E-Mail-with-Chocolatey)
- * [Restoring Chocolatey Database](Restoring-Chocolatey-Database)
- * [Clearing Blade Cache (Views)](Clearing-Blade-Cache)
- * [Configuring CORS (Important!!)](Configuring-CORS)
- * [Configuring Group Badges](Configuring-Habbo-Imaging)
- * [Configuring Youtube](Youtube)
+  * [ReCaptcha](ReCaptcha)
+  * [Maintenance Mode](Maintenance-Mode)
+  * [Sending E-Mail with Chocolatey](Sending-E-Mail-with-Chocolatey)
+  * [Restoring Chocolatey Database](Restoring-Chocolatey-Database)
+  * [Clearing Blade Cache (Views)](Clearing-Blade-Cache)
+  * [Configuring CORS (Important!!)](Configuring-CORS)
+  * [Configuring Group Badges](Configuring-Habbo-Imaging)
+  * [Configuring Youtube](Youtube)
 * **Customizing Chocolatey**
- * Customizing the Logo
- * Changing Texts
- * Changing Templates
+  * Customizing the Logo
+  * Changing Texts
+  * Changing Templates
 * Contribute to Chocolatey
 
