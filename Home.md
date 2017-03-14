@@ -20,5 +20,5 @@ Welcome to the **Chocolatey** Wiki!
   * Customizing the Logo
   * Changing Texts
   * Changing Templates
-* Contribute to Chocolatey
+* **Contribute to Chocolatey**
 
