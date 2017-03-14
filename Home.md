@@ -20,7 +20,7 @@ Welcome to the **Chocolatey** Wiki!
   * Customizing the Logo
   * Changing Texts
   * [Changing Maintenance Texts](Customizing-Maintenance-Texts)
-  * Change Client Startup Texts
+  * [Change Client Startup Texts](Customizing-Client-Startup-Texts)
   * Change Choco's Default Twitter
   * Configure Facebook Integration
   * Changing Templates
