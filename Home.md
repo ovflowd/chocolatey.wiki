@@ -19,6 +19,10 @@ Welcome to the **Chocolatey** Wiki!
 * **Customizing Chocolatey**
   * Customizing the Logo
   * Changing Texts
+  * Changing Maintenance Texts
+  * Change Client Startup Texts
+  * Change Choco's Default Twitter
+  * Configure Facebook Integration
   * Changing Templates
 * **Contribute to Chocolatey**
 
