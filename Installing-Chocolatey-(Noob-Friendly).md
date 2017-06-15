@@ -76,7 +76,7 @@ yum install phpmyadmin
 </pre>
 
 
-**Import arcturus-1.3.0.sql.**
+**Import arcturus-XX.XX.XX.sql.**
 
 Now you need configure the `.env` file from **Chocolatey**. Make sure that you configured all Database Settings correctly.
 
