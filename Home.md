@@ -19,7 +19,7 @@ Welcome to the **Chocolatey** Wiki!
   * [Configuring Youtube](Youtube)
 * **Customizing Chocolatey**
   * Customizing the Logo
-  * Changing Texts
+  * [Changing Texts](Changing-Texts)
   * [Changing Maintenance Texts](Customizing-Maintenance-Texts)
   * [Change Client Startup Texts](Customizing-Client-Startup-Texts)
   * Change Choco's Default Twitter
@@ -27,4 +27,3 @@ Welcome to the **Chocolatey** Wiki!
   * Changing Templates
 * **Contribute to Chocolatey**
   * [Translating Chocolatey to your Language](Translating-Chocolatey-to-your-Language)
-
