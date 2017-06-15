@@ -26,4 +26,5 @@ Welcome to the **Chocolatey** Wiki!
   * Configure Facebook Integration
   * Changing Templates
 * **Contribute to Chocolatey**
-  * Translating Chocolatey to your Language
+  * [Translating Chocolatey to your Language](Translating-Chocolatey-to-your-Language)
+
