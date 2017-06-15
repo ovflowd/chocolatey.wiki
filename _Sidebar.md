@@ -1,5 +1,6 @@
 * **Chocolatey Essentials**
-  * [Installing Chocolatey](Installing-Chocolatey)
+  * [Installing Chocolatey for Newbies](Installing-Chocolatey-(Noob-Friendly))
+  * [Installing Chocolatey for Normal Users](Installing-Chocolatey)
   * [Configuring SWF](Configuring-the-SWF-for-Arcturus)
 * **Chocolatey Features**
   * [ReCaptcha](ReCaptcha)
