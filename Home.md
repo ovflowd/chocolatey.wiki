@@ -5,7 +5,8 @@ Welcome to the **Chocolatey** Wiki!
 
 ### The Choco's Handbook
 * **Chocolatey Essentials**
-  * [Installing Chocolatey](Installing-Chocolatey)
+  * [Installing Chocolatey for Newbies](Installing-Chocolatey-(Noob-Friendly))
+  * [Installing Chocolatey for Normal Users](Installing-Chocolatey)
   * [Configuring SWF](Configuring-the-SWF-for-Arcturus)
 * **Chocolatey Features**
   * [ReCaptcha](ReCaptcha)
@@ -26,4 +27,3 @@ Welcome to the **Chocolatey** Wiki!
   * Changing Templates
 * **Contribute to Chocolatey**
   * Translating Chocolatey to your Language
-
