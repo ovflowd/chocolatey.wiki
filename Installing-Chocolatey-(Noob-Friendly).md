@@ -94,7 +94,7 @@ Now you only need do custom configuration on `config/chocolatey.php` be sure tha
 
 # Installing on Windows
 
-**Warning.:** Chocolatey isn't supported on Microsoft IIS yet.
+**Note.:** Chocolatey actually is compatible with IIS. (7 or higher)
 
 **Observation.:** This tutorial will be made for XAMPP
 
