@@ -1,4 +1,5 @@
 * **Chocolatey Essentials**
+  * [New Chocolatey Installation tutorial **brand new**](New-Tutorial)
   * [Installing Chocolatey for Newbies](Installing-Chocolatey-(Noob-Friendly))
   * [Installing Chocolatey for Normal Users](Installing-Chocolatey)
   * [Configuring SWF](Configuring-the-SWF-for-Arcturus)
