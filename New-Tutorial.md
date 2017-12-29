@@ -1,4 +1,4 @@
-### This Wiki page contains some guides made by @TheOmanNorge
+#### This Wiki page contains some guides made by @TheOmanNorge
 
 # Installing Composer and Migrating Chocolatey
 
